@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elite Solar Energy — Award Style</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#0a0f14;color:#fff;overflow-x:hidden;cursor:none}
+
+    /* ===== CURSOR GLOW ===== */
+    .cursor{
+      position:fixed;top:0;left:0;width:20px;height:20px;border-radius:50%;
+      background:rgba(30,255,139,.8);pointer-events:none;z-index:9999;
+      box-shadow:0 0 40px rgba(30,255,139,.9);
+      transform:translate(-50%,-50%);
+    }
+
+    /* ===== INTRO ===== */
+    .intro{
+      position:fixed;inset:0;background:#0a0f14;z-index:9998;
+      display:flex;align-items:center;justify-content:center;flex-direction:column;
+    }
+    .intro h1{font-size:3rem;color:#1eff8b}
+
+    /* ===== HERO ===== */
+    header{
+      height:100vh;
+      background:radial-gradient(circle at top,#1eff8b,#0f9b0f 40%,#0a0f14 70%);
+      display:flex;align-items:center;justify-content:center;text-align:center;
+    }
+    .hero h1{font-size:3.8rem}
+    .hero p{margin-top:15px;opacity:.9}
+
+    .btn{
+      margin-top:30px;padding:14px 44px;border-radius:40px;
+      background:linear-gradient(90deg,#1eff8b,#0f9b0f);color:#000;
+      text-decoration:none;font-weight:600;display:inline-block;
+    }
+
+    section{padding:110px 10%}
+
+    /* ===== ABOUT ===== */
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+    .about h2{font-size:3rem;color:#1eff8b}
+    .about p{opacity:.85;line-height:1.8;margin-top:15px}
+    .about img{width:100%;border-radius:30px;box-shadow:0 30px 90px rgba(0,0,0,.7)}
+
+    /* ===== CASE STUDY ===== */
+    .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;margin-top:70px}
+    .case{
+      background:#111822;border-radius:24px;padding:25px;border:1px solid rgba(30,255,139,.2)
+    }
+    .case span{color:#1eff8b;font-weight:600}
+
+    /* ===== LOGOS ===== */
+    .logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:40px;align-items:center;opacity:.8}
+    .logos div{background:#111822;padding:20px;border-radius:18px;text-align:center}
+
+    /* ===== FORM ===== */
+    .contact-form{
+      max-width:600px;margin:auto;background:#111822;padding:35px;border-radius:28px;
+      display:flex;flex-direction:column;gap:18px;border:1px solid rgba(30,255,139,.2)
+    }
+    .contact-form input,.contact-form textarea{
+      padding:14px;background:#0a0f14;border:1px solid rgba(255,255,255,.1);
+      border-radius:12px;color:#fff
+    }
+    .contact-form button{
+      padding:14px;border:none;border-radius:30px;font-weight:600;cursor:pointer;
+      background:linear-gradient(90deg,#1eff8b,#0f9b0f)
+    }
+
+    .whatsapp{
+      position:fixed;bottom:25px;right:25px;width:60px;height:60px;border-radius:50%;
+      background:#25d366;color:#000;display:flex;align-items:center;justify-content:center;
+      font-size:28px;box-shadow:0 0 35px rgba(37,211,102,.7);z-index:999
+    }
+
+    footer{text-align:center;padding:30px;opacity:.6}
+
+    @media(max-width:900px){.about{grid-template-columns:1fr}.hero h1{font-size:2.4rem}}
+  </style>
+</head>
+<body>
+
+<div class="cursor"></div>
+
+<div class="intro"><h1>Charging the Future ☀️</h1></div>
+
+<header>
+  <div class="hero">
+    <h1 class="hero-title">Solar That Feels Premium</h1>
+    <p class="hero-text">Designed to save energy. Built to impress.</p>
+    <a href="#contact" class="btn magnetic">Get Consultation</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="about">
+    <div>
+      <h2>Engineering Energy Freedom</h2>
+      <p>We install high-performance solar systems that reduce bills by up to 70%.</p>
+      <p>Trusted by homeowners, factories & institutions.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276">
+  </div>
+
+  <div class="cases">
+    <div class="case"><span>Before:</span> ₹18,000 / month bill<br><span>After:</span> ₹3,200 / month</div>
+    <div class="case"><span>Before:</span> Diesel backup<br><span>After:</span> 24/7 Solar Power</div>
+    <div class="case"><span>ROI:</span> Recovered cost in 3.5 years</div>
+  </div>
+</section>
+
+<section>
+  <h2 style="text-align:center;color:#1eff8b;margin-bottom:60px">Trusted By</h2>
+  <div class="logos">
+    <div>🏭 Factory</div>
+    <div>🏫 School</div>
+    <div>🏥 Hospital</div>
+    <div>🏢 Corporate</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 style="text-align:center;color:#1eff8b;margin-bottom:40px">Start Your Solar Journey</h2>
+  <form class="contact-form" onsubmit="sendWhatsApp(event)">
+    <input id="name" placeholder="Your Name" required>
+    <input id="phone" placeholder="Phone Number" required>
+    <textarea id="msg" rows="4" placeholder="Project Details"></textarea>
+    <button type="submit" class="magnetic">Send on WhatsApp</button>
+  </form>
+</section>
+
+<a href="https://wa.me/919999999999" class="whatsapp">⚡</a>
+
+<footer>© 2026 Elite Solar — Award Level Experience</footer>
+
+<script>
+  /* Cursor */
+  const cursor=document.querySelector('.cursor');
+  document.addEventListener('mousemove',e=>{
+    cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px';
+  });
+
+  /* Intro */
+  gsap.to('.intro',{opacity:0,delay:1.5,duration:1,onComplete:()=>document.querySelector('.intro').remove()});
+
+  /* Hero */
+  gsap.from('.hero-title',{y:80,opacity:0,duration:1.2});
+  gsap.from('.hero-text',{y:40,opacity:0,delay:.3});
+
+  /* Scroll */
+  gsap.from('.about div',{scrollTrigger:'#about',x:-80,opacity:0});
+  gsap.from('.about img',{scrollTrigger:'#about',x:80,opacity:0});
+  gsap.from('.case',{scrollTrigger:'.cases',y:50,opacity:0,stagger:.2});
+
+  /* WhatsApp Form */
+  function sendWhatsApp(e){
+    e.preventDefault();
+    const n=name.value,p=phone.value,m=msg.value;
+    window.open(`https://wa.me/919999999999?text=Name:%20${n}%0APhone:%20${p}%0AMessage:%20${m}`,'_blank');
+  }
+</script>
+
+</body>
+</html>
